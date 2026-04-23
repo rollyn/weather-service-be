@@ -90,7 +90,7 @@ Optional:
 
 ## Clone the Repository
 ```powershell
-git clone https://github.com/your-username/weather-service-be.git
+git clone https://github.com/rollyn/weather-service-be.git
 cd weather-service-be
 ```
 
