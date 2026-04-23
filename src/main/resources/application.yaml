@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: weather-service-be
+  cache:
+    type: simple #update to redis if available
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+weather:
+  default-city: Melbourne
+  provider-timeout-millis: 1500
+  weather-stack:
+    base-url: api.weatherstack.com
+    api-key: ${WEATHERSTACK_API_KEY:} #should be env value
+    path: /current
+  open-weather-map:
+    base-url: api.openweathermap.org
+    api-key: ${OPENWEATHER_API_KEY:} #should be env value
+    path: /data/2.5/weather
+
+logging:
+  level:
+    org.springframework.data.redis: DEBUG
