@@ -95,14 +95,41 @@ cd weather-service-be
 ```
 
 ## Configuration
-Set API keys as environment variables (recommended):
+This service uses two weather providers and expects both API keys from environment variables:
+- Weatherstack (`WEATHERSTACK_API_KEY`)
+- OpenWeather (`OPENWEATHER_API_KEY`)
 
+If you do not have accounts yet, create them first and generate API keys:
+- Weatherstack: https://weatherstack.com/
+- OpenWeather: https://openweathermap.org/
+
+Default application configuration is in `src/main/resources/application.yaml`.
+
+## Before Running the Service
+1. Create provider accounts and generate API keys:
+   - Weatherstack: https://weatherstack.com/
+   - OpenWeather: https://openweathermap.org/
+2. Add both keys to environment variables in your shell.
+
+Windows PowerShell:
 ```powershell
 $env:WEATHERSTACK_API_KEY="your_weatherstack_key"
 $env:OPENWEATHER_API_KEY="your_openweather_key"
 ```
 
-Default application configuration is in `src/main/resources/application.yaml`.
+Windows Command Prompt:
+```cmd
+set WEATHERSTACK_API_KEY=your_weatherstack_key
+set OPENWEATHER_API_KEY=your_openweather_key
+```
+
+macOS (zsh/bash):
+```bash
+export WEATHERSTACK_API_KEY="your_weatherstack_key"
+export OPENWEATHER_API_KEY="your_openweather_key"
+```
+
+3. Start the service using one of the run commands below.
 
 ## Build / Compile
 Using Maven Wrapper (recommended):
